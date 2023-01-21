@@ -1,0 +1,18 @@
+{
+    "[javascript]": {
+        "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+        "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+        }
+    },
+    "[css]": {
+        "editor.defaultFormatter": "vtfn.stylint",
+        "editor.codeActionsOnSave": {
+        "source.fixAll.stylelint": true
+        }
+    },
+    "gitlens.advanced.blame.customArguments": [
+        "--ignore-revs-file",
+        ".git-blame-ignore-revs"
+     ],
+}
