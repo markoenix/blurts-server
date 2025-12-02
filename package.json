@@ -30,7 +30,7 @@
     "isemail": "3.2.0",
     "knex": "^2.2.0",
     "mozlog": "3.0.2",
-    "nodemailer": "^6.7.8",
+    "nodemailer": "^7.0.11",
     "nodemailer-express-handlebars": "5.0.0",
     "pg": "^8.7.1",
     "redis": "3.1.1",
